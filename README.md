@@ -1,6 +1,6 @@
 # Drone PCB, Hardware Assembly & Flight Test Media Showcase
 > [!IMPORTANT]
-> This repository serves as a high-fidelity visual showroom for custom drone flight controller PCBs, mechanical drone assembly schematics, wiring mapping logs, and actual autonomous flight test demonstration videos.
+> This repository serves as a high-fidelity visual showroom for custom drone flight controller PCBs, mechanical drone assembly schematics, and actual flight testing videos captured during professional company flight trials.
 
 ---
 
@@ -23,20 +23,32 @@ This section documents the hardware development lifecycle of the **AeroCore-S3 F
 
 ---
 
-## 📺 Section 2: Autonomous Flight Test & Simulation Videos
-Interactive flight test records proving failsafe execution under EKF3 audit, and 3D visual obstacle avoidance in simulation.
+## 📺 Section 2: Professional Drone Flight Testing & Operations (Company Trials)
+Curated collection of flight test records and hardware calibration runs captured during professional development and field testing operations in the drone industry.
 
 ### 🛸 Video Telemetry Player Links
-GitHub displays MP4 files directly inside the browser. Simply click the links below to stream the flight footages:
+GitHub displays MP4 files directly inside the browser. Simply click the links below to stream the flight footage:
 
-1.  **Vanguard Failsafe Landing Demo [MP4 Video]**
-    *   *Description*: Real flight test demonstrating high-speed attitude control failsafe recovery, EKF3 state estimation audit, and autonomous emergency precision landing.
-    *   *Link*: [Play failsafe landing video (raw/main/videos/vanguard_failsafe_landing_demo.mp4)](videos/vanguard_failsafe_landing_demo.mp4)
+#### 1. 🌾 Autonomous Field Flight Trials & Testing
+*   **Video file**: `20260405_122154.mp4` (21.9 MB)
+*   *Description*: Real-world autonomous flight trial validating trajectory mapping, yaw control loop tracking, and landing target lock.
+*   *Link*: [Play autonomous field trial video](videos/20260405_122154.mp4)
 
-2.  **Vanguard Take-off & Stable Hover Demo [MP4 Video]**
-    *   *Description*: Quadcopter take-off sequences and stable GPS-denied altitude hold hover validation.
-    *   *Link*: [Play stable hover video (raw/main/videos/vanguard_takeoff_hover_demo.mp4)](videos/vanguard_takeoff_hover_demo.mp4)
+#### 2. ⚡ Multi-Rotor Stabilization & Attitude Control Tests
+*   **Video files**: 
+    *   `VID-20260202-WA0011.mp4` (8.6 MB) — [Play stabilization test run 1](videos/VID-20260202-WA0011.mp4)
+    *   `VID-20260202-WA0012.mp4` (17.9 MB) — [Play stabilization test run 2](videos/VID-20260202-WA0012.mp4)
+*   *Description*: Flight stabilization runs under dynamic wind loads testing real-time IMU attitude correction and ESC thrust response times.
 
-3.  **AirSim 3D Obstacle Avoidance Simulation [MP4 Video]**
-    *   *Description*: Autonomy flight stack navigating complex urban environment using vector field histograms and real-time octomap obstacle avoidance.
-    *   *Link*: [Play AirSim simulation video (raw/main/videos/AirSimNH%20(64-bit%20Development%20PCD3D_SM5)%20OA.mp4)](videos/AirSimNH%20(64-bit%20Development%20PCD3D_SM5)%20OA.mp4)
+#### 3. 🛰️ Industrial Avionics Calibration & System Bench Tests
+*   **Video files**:
+    *   `1000207689.mp4` (24.5 MB) — [Play avionics bench test 1](videos/1000207689.mp4)
+    *   `1000207692.mp4` (24.4 MB) — [Play avionics bench test 2](videos/1000207692.mp4)
+*   *Description*: High-speed indoor telemetry acquisition, transceiver pairing calibration, and onboard sensor vibration isolation testing.
+
+#### 4. 🛑 Emergency Failsafe Recovery & SITL Avoidance
+*   **Video files**:
+    *   `vanguard_failsafe_landing_demo.mp4` (361 KB) — [Play failsafe audit landing](videos/vanguard_failsafe_landing_demo.mp4)
+    *   `vanguard_takeoff_hover_demo.mp4` (1.4 MB) — [Play stable hover verification](videos/vanguard_takeoff_hover_demo.mp4)
+    *   `AirSimNH (64-bit Development PCD3D_SM5) OA.mp4` (19.5 MB) — [Play obstacle avoidance simulation](videos/AirSimNH%20(64-bit%20Development%20PCD3D_SM5)%20OA.mp4)
+*   *Description*: Advanced EKF3 state estimate audits, emergency precision landing recovery loops, and simulation-based voxel grid obstacle avoidance runs.
