@@ -1,6 +1,6 @@
 # Drone PCB, Hardware Assembly & Flight Test Media Showcase
 > [!IMPORTANT]
-> This repository serves as a high-fidelity visual showroom for custom drone flight controller PCBs, mechanical drone assembly prototypes, hardware integration schematics, and actual flight testing videos captured during professional company flight trials.
+> This repository serves as a high-fidelity visual showroom for custom drone flight controller PCBs, mechanical drone assembly prototypes, industrial fleet setups, and actual flight testing videos captured during professional company flight trials.
 
 ---
 
@@ -48,7 +48,30 @@ This section documents the hands-on hardware development, electrical debugging, 
 
 ---
 
-## 📺 Section 2: Professional Drone Flight Testing & Operations (Company Trials)
+## 🛰️ Section 2: Industrial Multi-UAV Fleets, Ducted Mapping & Micro-Robotics
+This section showcases the diverse range of robotic drone platforms, ducted sensor arrays, and micro-swarm flight systems deployed in industrial testing and mapping applications.
+
+### 📷 1. Multi-UAV Fleet Operations Showcase
+*   **Image File**: `images/multi_uav_fleet_presentation.png`
+*   *Description*: An impressive line-up of professional flight platforms developed during industrial company operations. Includes custom long-endurance quadcopters with telemetry transceivers, commercial copter bodies, and central robotic mapping chassis configurations displayed on an industrial presentation stand.
+*   *View*:
+    <br><img src="images/multi_uav_fleet_presentation.png" width="600" alt="Multi-UAV Fleet Presentation Showcase">
+
+### 📷 2. Ducted Cinewhoop Stereo-Mapping UAV
+*   **Image File**: `images/cinewhoop_ducted_stereo_mapping.png`
+*   *Description*: Custom ducted cinewhoop platform engineered for indoor mapping and inspection. Equipped with a stereoscopic dual-camera visual tracking sensor on the nose, enabling real-time Visual Inertial Odometry (VIO), high-density spatial voxel grid mapping (Octomap), and robust GPS-denied obstacle avoidance in narrow spaces.
+*   *View*:
+    <br><img src="images/cinewhoop_ducted_stereo_mapping.png" width="450" alt="Ducted Cinewhoop Stereo-Mapping UAV">
+
+### 📷 3. Pluto Micro-UAV Swarm Robotics Platform
+*   **Image File**: `images/micro_drone_esp8266_pcb.png`
+*   *Description*: Top-down layout of a micro quadcopter platform equipped with prop guard rings and an integrated logic mainboard. Features an onboard ESP8266 Wi-Fi microcontroller core and PCB antenna, designed for swarm coordination tests, peer-to-peer localized mesh networks, and micro-aerial vehicle (MAV) controls validation.
+*   *View*:
+    <br><img src="images/micro_drone_esp8266_pcb.png" width="400" alt="Pluto Micro-UAV ESP8266 PCB Layout">
+
+---
+
+## 📺 Section 3: Professional Drone Flight Testing & Operations (Company Trials)
 Curated collection of flight test records and hardware calibration runs captured during professional development and field testing operations in the drone industry.
 
 ### 🛸 Video Telemetry Player Links
